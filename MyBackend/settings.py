@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-b2uu2o!t#uj6oab0@w_+fa)_q-%f!23ww38n^374v+6x+r1tra
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['https://peitel-backend-n03i.onrender.com', 'peitel-backend-n03i.onrender.com','127.0.0.1', '127.0.0.1:8000', 'http://192.168.30.113:8000/', '192.168.30.113:8000', '192.168.30.113']
+ALLOWED_HOSTS = ['https://peitel-backend-e6ys.onrender.com', 'peitel-backend-e6ys.onrender.com','127.0.0.1', '127.0.0.1:8000', 'http://192.168.30.113:8000/', '192.168.30.113:8000', '192.168.30.113']
 
 
 # Application definition
